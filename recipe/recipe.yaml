@@ -1,6 +1,6 @@
 context:
   name: pyearth
-  version: "0.2.5"
+  version: "0.2.6"
 
 package:
   name: ${{ name|lower }}
@@ -8,10 +8,10 @@ package:
 
 source:
   url: https://github.com/changliao1025/pyearth/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 2eb6e9105f0bb0cc9223627831f6f4f64475e717c5f52262c3e8003b41fbaf12
+  sha256: 28db98108a4f5258a6decfa792dd989977710ee641b21c1cce3f5daffd8701dc
 
 build:
-  number: 1
+  number: 0
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
 requirements:
